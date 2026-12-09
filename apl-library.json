@@ -1,20 +1,20 @@
 {
-  "name": "flask_weasyprint",
-  "package": "flask_weasyprint",
-  "version": "1.0.0",
-  "title": "مكتبة flask_weasyprint — مكتبة flask_weasyprint للغة APL للغة APL",
-  "description": "مكتبة flask_weasyprint للغة APL. كلمات عربية للغة APL تلف حزمة flask_weasyprint.",
-  "entry": "flask_weasyprint_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "flask_weasyprint"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "flask_weasyprint"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-flask_weasyprint"
+ "name": "flask_weasyprint",
+ "package": "flask_weasyprint",
+ "version": "1.0.0",
+ "title": "مكتبة flask_weasyprint للغة APL",
+ "description": "مكتبة flask_weasyprint للغة APL. كلمات عربية للغة APL تلف حزمة flask_weasyprint.",
+ "entry": "flask_weasyprint_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "flask_weasyprint"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "flask_weasyprint"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-flask_weasyprint"
 }

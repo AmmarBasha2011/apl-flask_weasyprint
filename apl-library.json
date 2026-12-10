@@ -3,7 +3,7 @@
  "package": "flask_weasyprint",
  "version": "1.0.0",
  "title": "مكتبة flask_weasyprint للغة APL",
- "description": "مكتبة flask_weasyprint للغة APL. كلمات عربية للغة APL تلف حزمة flask_weasyprint.",
+ "description": "توليد PDF داخل تطبيقات Flask بأسماء عربية: تحويل HTML وCSS إلى مستند.",
  "entry": "flask_weasyprint_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
